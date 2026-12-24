@@ -1,4 +1,4 @@
-# dash-ColorOS17-Port
+# Redmi Turbo 5 Max · ColorOS 17 Global 移植
 
 把 **ColorOS 17**（warhol / CPH2791 基线）移植到 **Redmi Turbo 5 Max**（代号 `dash`，型号 `2602BRT18C`，MT6991 / 天玑 9500s）的**方法、脚本与排障记录**。
 

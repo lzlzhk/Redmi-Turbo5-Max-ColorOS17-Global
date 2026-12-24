@@ -15,7 +15,7 @@ payload/*
 
 # 构建产物与日志
 out_*/
-build/
+/build/
 *.log
 super.sha256
 super_inspect.json
