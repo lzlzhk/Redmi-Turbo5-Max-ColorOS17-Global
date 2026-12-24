@@ -1,0 +1,35 @@
+# 绝对不要提交厂商二进制
+*.img
+*.bin
+*.apk
+*.so
+*.jar
+*.vdex
+*.oat
+*.rar
+*.7z
+
+# payload 目录只留占位
+payload/*
+!payload/.gitkeep
+
+# 构建产物与日志
+out_*/
+build/
+*.log
+super.sha256
+super_inspect.json
+
+# 本地备份
+*_backup/
+*.bak
+*.bak.*
+
+# 系统噪音
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
