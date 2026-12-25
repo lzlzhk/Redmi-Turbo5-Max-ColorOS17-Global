@@ -127,7 +127,7 @@ powershell -File scripts/build/build_super.ps1 -Root D:\PortingLab -Src <源树>
 
 - **dash 的开源设备树**（`android_device_xiaomi_dash`、`MewType-device_xiaomi_dash`，LineageOS 24.0 基线）
   —— 核对分区布局、`fstab.mt6991`、HAL 能力清单时参考
-- **酷安社区**的移植与互联排障帖 —— 通信共享/一碰互联这条线的排查方向参考了社区帖子（[链接](https://www.coolapk.com/feed/75599307)）
+- **酷安社区**的移植与互联排障帖 —— 通信共享/一碰互联这条线的排查方向参考了社区帖子
 - **ColorOS 的反汇编符号** —— `CameraServiceExtImpl_mtk.cpp` 这类源码路径并非来自泄露源码，而是从 `.so` 的符号名与字符串反推得到
 - 各类 MTK 机型移植经验（`fastbootd` 与 `vbmeta` 组合、`super` 直刷、`my_stock` 布局）
 
