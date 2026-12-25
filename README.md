@@ -2,15 +2,15 @@
 
 把 **ColorOS 17**（warhol / CPH2791 基线）移植到 **Redmi Turbo 5 Max**（代号 `dash`，型号 `2602BRT18C`，MT6991 / 天玑 9500s）的**方法、脚本与排障记录**。
 
-[![状态](https://img.shields.io/badge/状态-可日常使用-brightgreen)]() [![版本](https://img.shields.io/badge/镜像-v26-blue)]() [![不含固件](https://img.shields.io/badge/仓库-不含固件与APK-lightgrey)]()
+[![状态](https://img.shields.io/badge/状态-可使用-brightgreen)]() [![版本](https://img.shields.io/badge/镜像-v26-blue)]() [![不含固件](https://img.shields.io/badge/仓库-不含固件与APK-lightgrey)]()
 
 > 这里没有"一键刷机包"。仓库只放**怎么改**：脚本、偏移、日志证据、踩坑记录。固件与厂商 APK 请自行从你合法持有的设备/固件中提取。
 
 ---
 
-## 基本日用
+## 能用
 
-一句话：**基本能日用**。日常通讯、拍照、影音、文件互传都没问题；互联类功能（投屏等部分可用）通信共享、一碰互联还没打通，人脸解锁不能用。
+一句话：**能用**。日常通讯、拍照、影音、文件互传都没问题；互联类功能（投屏等部分可用）通信共享、一碰互联还没打通，人脸解锁不能用。其他未知bug。
 
 | 场景 | 状态 | 备注 |
 |---|---|---|
